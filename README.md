@@ -23,3 +23,7 @@ Loop Engineering includes supporting references and portability guidance. Trip P
 These are instructions for an AI agent, not standalone applications. Results depend on the agent's capabilities, available tools, and access.
 
 Review proposed actions before allowing changes to infrastructure or external services. Skill instructions do not replace your organization's approval and security requirements.
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for how to report a vulnerability.
