@@ -8,6 +8,7 @@ Reusable agent skills for structured engineering work and practical planning.
 |---|---|---|
 | Loop Engineering | Structures technical work around planning, execution, observation, verification, reflection, and reporting. | [Guide](loop-engineering/README.md) · [Skill](loop-engineering/SKILL.md) |
 | Trip Planner | Plans trips around budget, travel distances, logistics, and current information. | [Skill](trip-planner/SKILL.md) |
+| be-fable | One working method for any task: confirm what is wanted, check assumptions, flag irreversible steps, verify the result and report confidence. | [Skill](skills/be-fable/SKILL.md) |
 
 ## Getting Started
 
